@@ -1,0 +1,17 @@
+# Node
+**/node_modules/
+**/.playwright/
+
+# Screenshots and iteration history (local only — not part of the shared template)
+revealjs/presentations/*/screenshots/
+revealjs/presentations/*/iterations/
+
+# All teammate deck folders (anything under revealjs/presentations/)
+revealjs/presentations/
+
+# PDFs (generated locally — not committed)
+*.pdf
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
