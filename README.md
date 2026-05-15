@@ -2,6 +2,26 @@
 
 AMD-branded presentation tooling for teams. Build polished slides using the AMD design system with AI-assisted authoring, automated screenshot review, and optional PDF export.
 
+> **This is a GitHub template repository.** Click **"Use this template"** (green button at the top of the page) to create your own copy — do not fork or clone directly. Each teammate gets their own independent repo; your decks stay private and are never pushed to the shared template.
+
+---
+
+## Getting started
+
+1. Click **"Use this template"** → **"Create a new repository"** on GitHub
+2. Clone your new repo:
+   ```bash
+   git clone https://github.com/<your-org>/<your-repo>.git
+   cd <your-repo>/revealjs
+   bash setup.sh
+   ```
+3. Create your first deck:
+   ```bash
+   cp -r _template presentations/my-deck
+   cd presentations/my-deck
+   ```
+4. Open `amd-presentations/revealjs` in Claude Code and describe what you want to build.
+
 ---
 
 ## Which tool?
@@ -24,8 +44,8 @@ AMD-branded presentation tooling for teams. Build polished slides using the AMD 
 ### Setup (one time)
 
 ```bash
-git clone https://github.com/AMD-ORG/amd-presentations.git
-cd amd-presentations/revealjs
+git clone https://github.com/<your-org>/<your-repo>.git
+cd <your-repo>/revealjs
 bash setup.sh
 ```
 
